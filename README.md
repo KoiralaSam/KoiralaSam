@@ -12,11 +12,21 @@ I'm a **Programmer** passionate about building impactful web applications and so
 
 ## Tech Stack
 
-### Frontend                            ### Backend                     ### Other Tools
-- **React**, **Next.js**                - **Go (Gin Framework)**        - **Progressive Web Apps (PWA)**  
-- **TypeScript**, **JavaScript**        - **SQL & postgreSQL**          - **Git & GitHub**
-- **Tailwind CSS**                      - **MongoDB**                   - **React Native**
-                                        - **REST APIs**
+### Frontend                            
+- **React**, **Next.js**                
+- **TypeScript**, **JavaScript**      
+- **Tailwind CSS**                     
+                                       
+### Backend                    
+- **Go (Gin Framework)**        
+- **SQL & postgreSQL**         
+- **MongoDB**
+- **REST APIs**
+
+### Other Tools
+- **Progressive Web Apps (PWA)**  
+- **Git & GitHub**
+- **React Native**
 
 ---
 
